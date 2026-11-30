@@ -9,14 +9,21 @@
 </head>
 <body>
     <header>
-        <img src="./assets/img/Pokemon_logo.svg.png" alt="Pokemon" class="poke-logo">
+        <a href="./index.html">
+            <img src="./assets/img/Pokemon_logo.svg.png" alt="Pokemon" class="poke-logo">
+        </a>
     </header>
 
-    <input type="text" id="searchInput" placeholder="Search Pokemon">
-    <button id="searchBtn">Search</button>
-    <button id="prevBtn">Previous</button>
-    <button id="nextBtn">Next</button>
-    <button id="resetBtn">Reset</button>
+    <div class="buscadores">
+        <input type="text" id="searchInput" placeholder="Search Pokemon">
+        <button id="searchBtn">Search</button>
+        <button id="prevBtn">Previous</button>
+        <button id="nextBtn">Next</button>
+        <button id="resetBtn">Reset</button>
+        <a href="./favorites.html" class="favorites-link">
+            <img src="https://res.cloudinary.com/ues3uf7h/image/upload/v1796054095/cartoon-pokeball-sticker-preview-1024x682.png" alt="pokeball-favoritos">
+        </a>
+    </div>
     <div id="app"></div>
 
     <script src="./js/script.js"></script>

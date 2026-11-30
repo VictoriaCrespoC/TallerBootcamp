@@ -13,6 +13,35 @@ let limit = 10;
 let offset = 0;
 
 
+// FUNCIONES DE FAVORITOS
+
+// Obtener los favoritos guardados
+const getFavorites = () => {
+    return JSON.parse(localStorage.getItem("favorites")) || [];
+};
+
+// Añadir o eliminar un Pokémon de favoritos
+const toggleFavorite = (pokemon) => {
+    let favorites = getFavorites();
+
+    const isFavorite = favorites.some(
+        (favorite) => favorite.id === pokemon.id
+    );
+
+    if (isFavorite) {
+        favorites = favorites.filter(
+            (favorite) => favorite.id !== pokemon.id
+        );
+    } else {
+        favorites.push(pokemon);
+    }
+
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+
+    return !isFavorite;
+};
+
+
 // FUNCIÓN PARA MOSTRAR LAS TARJETAS
 const renderPokemons = (pokemonList) => {
     app.innerHTML = "";
@@ -32,6 +61,7 @@ const renderPokemons = (pokemonList) => {
         image.alt = pokemon.name;
 
         const types = document.createElement("p");
+        types.classList.add("pokemon-type");
         types.textContent = pokemon.types
             .map((type) => type.type.name)
             .join(" / ");
@@ -39,7 +69,34 @@ const renderPokemons = (pokemonList) => {
         const description = document.createElement("p");
         description.textContent = `Altura: ${pokemon.height / 10} m | Peso: ${pokemon.weight / 10} kg`;
 
-        card.append(number, image, name, types, description);
+        // Botón de favoritos
+        const favoriteBtn = document.createElement("button");
+
+        const isFavorite = getFavorites().some(
+            (favorite) => favorite.id === pokemon.id
+        );
+
+        favoriteBtn.textContent = isFavorite
+            ? "★ Quitar de favoritos"
+            : "☆ Añadir a favoritos";
+
+        favoriteBtn.classList.add("favorite-btn");
+
+        if (isFavorite) {
+            favoriteBtn.classList.add("is-favorite");
+        }
+
+        favoriteBtn.addEventListener("click", () => {
+            const added = toggleFavorite(pokemon);
+
+            favoriteBtn.textContent = added
+                ? "★ Quitar de favoritos"
+                : "☆ Añadir a favoritos";
+
+            favoriteBtn.classList.toggle("is-favorite", added);
+        });
+
+        card.append(number, image, name, types, description, favoriteBtn);
         app.append(card);
     });
 };
@@ -60,13 +117,13 @@ const getPokemons = async () => {
 
         // Obtenemos los detalles de cada Pokémon
         const pokemonPromises = data.results.map(async (pokemon) => {
-            const response = await fetch(pokemon.url);
+            const response2 = await fetch(pokemon.url);
 
-            if (!response.ok) {
+            if (!response2.ok) {
                 throw new Error("No hemos podido obtener los datos del Pokémon");
             }
 
-            const pokemonData = await response.json();
+            const pokemonData = await response2.json();
 
             return pokemonData;
         });
@@ -104,8 +161,6 @@ const searchPokemon = async () => {
 
         const pokemon = await response.json();
 
-        // La búsqueda devuelve un solo Pokémon.
-        // Lo metemos en un array para utilizar renderPokemons.
         renderPokemons([pokemon]);
 
     } catch (error) {

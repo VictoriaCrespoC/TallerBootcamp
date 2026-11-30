@@ -1,6 +1,6 @@
 body {
   font-family: 'Arial', sans-serif;
-  background-color: #f2f2f2;
+  background-color: #f4e8d2;
   margin: 0;
 }
 
@@ -16,12 +16,34 @@ header {
   width: 200px;
 
 }
+.buscadores {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    flex-wrap: nowrap;
+    background-color: #e4e4e4;
+}
+
+.favorites-link {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.favorites-link img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    cursor: pointer;
+}
 
 #app {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 20px;
+  background-color: rgb(37, 38, 106);
 
   padding: 20px;
 }
@@ -70,12 +92,12 @@ header {
 
 /*Estilos de las tarjetas pokemon*/
 .pokemon-card {
-    background-color: white;
+    background-color: rgb(218, 167, 0);
     width: 180px;
     padding: 20px;
     border-radius: 15px;
     text-align: center;
-    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.5);
     text-transform: capitalize;
     transition: transform 0.2s;
 }
@@ -87,15 +109,56 @@ header {
 .pokemon-card img {
     width: 130px;
     height: 130px;
+    background-color: aliceblue;
+    border: 8px solid aliceblue;
+    border-radius: 25%;
     object-fit: contain;
 }
 
 .pokemon-card h3 {
     margin: 5px 0 12px;
     font-size: 20px;
+    font-weight: 900;
+    color:rgb(37, 38, 106);
+    text-shadow: rgb(255, 244, 195);
 }
 
 .pokemon-card p {
     margin: 8px 0;
     font-size: 14px;
+}
+
+.pokemon-type {
+    background-color: #b4aba6;
+    color: white;
+    font-weight: 700;
+    padding: 5px 5px;
+    border-radius: 20px;
+}
+
+
+/*favoritos*/
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 10px 0 20px;
+    color: #252568;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: #f37021;
+}
+
+#favoritesApp {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
 }
