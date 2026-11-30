@@ -214,9 +214,9 @@ strong {
 
 #html-header {
     background-color: var(--color-background);
-    height: auto;
+    height: var(--header-height);
     position: sticky;
-    top: var(--header-height);
+    top: 0;
     width: 100%;
     z-index: 999;
     box-shadow: var(--box-shadow);
@@ -225,9 +225,9 @@ strong {
 }
 #css-header {
     background-color: var(--color-background);
-    height: auto;
+    height: var(--header-height);
     position: sticky;
-    top: var(--header-height);
+    top: 0;
     width: 100%;
     z-index: 999;
     box-shadow: var(--box-shadow);
@@ -236,9 +236,9 @@ strong {
 }
 #js-header {
     background-color: var(--color-background);
-    height: auto;
+    height: var(--header-height);
     position: sticky;
-    top: var(--header-height);
+    top: 0;
     width: 100%;
     z-index: 999;
     box-shadow: var(--box-shadow);
@@ -258,13 +258,12 @@ strong {
     }
 
 .cheatsheet-nav ul{
-    display:flex;
+    display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
     gap: 10px;
     margin: 0;
-    padding-right: 15px 20px;
     font-size: var(--font-size-base);
     font-weight: var(--font-weight-bold);
     color: var(--color-primary);

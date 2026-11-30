@@ -7,6 +7,7 @@
     --dark-border: #66533F;
     --dark-text: #F0E8DC;
     --dark-hero: #C18B4D;
+    --color-accent: #777453;
 }
 
 
@@ -16,7 +17,7 @@ body.darkmode{
 }
 
 
-body.darkmode nav{
+body.darkmode .header-container{
   background-color: var(--dark-background);
   border-bottom: #B49A78;
   box-shadow: var(--box-shadow);
@@ -213,9 +214,8 @@ body.darkmode .skill-tag{
 }
 
 /*DARKMODE DE CHEATSHEETS*/
-body.darkmode .cheatsheet-nav {
-  background-color: var(--dark-accent);
-
+body.darkmode #html-header {
+  background-color: var(--color-accent);
 }
 
 body.darkmode .cheat-card{

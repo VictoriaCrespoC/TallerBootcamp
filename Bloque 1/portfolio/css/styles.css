@@ -47,23 +47,28 @@ body{
   right: 0;
   }
 
-.header{
+.header-container {
+  background-color: var(--color-background);
+  box-shadow: 0 2px 8px var(--box-shadow);
+  height: var(--header-height);
+  position: sticky;
+  top: 0;
+  left: 0;
+  padding: 10px;
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 20;
+}
+
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: var(--header-height);
   box-sizing: border-box;
-  background-color: var(--color-background);
-  position: fixed;
-  top: 0;
-  left: 0;
-  padding: 20px;
-  margin: 0;
-  width: 100%;
-  z-index: 100;
-  border-bottom: #B49A78;
-  box-shadow: var(--box-shadow);
+  
 }
+
 
 .logo img{
   height: 50px;
@@ -83,7 +88,7 @@ body{
 }
 
 .nav ul{
-  display:flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   gap: 40px;
@@ -93,7 +98,7 @@ body{
   color: var(--color-primary);
 }
 footer ul{
-  display:flex;
+  display: flex;
   justify-content: center;
   align-items: center;
   gap: 40px;
@@ -135,7 +140,7 @@ footer ul{
     background-color: none;
     border: none;
     cursor: pointer;
-    padding: var(--header-height);
+    padding: 8px;
   }
   .hamburguer span{
     width: 25px;
@@ -144,8 +149,8 @@ footer ul{
   }
   .menu-burguer {
     display: none;
-    position: fixed;
-    top: var(--header-height);
+    position: absolute;
+    top: 100%;
     box-sizing: border-box;
     right: -100%;
     width: 100%;
@@ -186,7 +191,6 @@ footer ul{
 main{
   padding: var(--spacing-main);
   flex: 1;
-  margin-top: var(--header-height);  
 }
 
 section{
