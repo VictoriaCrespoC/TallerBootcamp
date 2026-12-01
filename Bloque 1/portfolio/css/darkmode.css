@@ -17,7 +17,7 @@ body.darkmode{
 }
 
 
-body.darkmode .header-container{
+body.darkmode #header-container{
   background-color: var(--dark-background);
   border-bottom: #B49A78;
   box-shadow: var(--box-shadow);
@@ -31,15 +31,11 @@ body.darkmode ul{
 body.darkmode .contacto{
   background-color: var(--color-accent);
   color: var(--color-background);
-  padding: 10px;
-  border: 5px;
-  border-radius: 15%;
 }
-/*.contacto:hover{
-  background-color: var(--color-background);
-  color: var(--color-accent);  
-}*/
-
+body.darkmode .contacto:hover{
+  background-color: var(--dark-secondary);
+  color: var(--dark-background);
+}
 
 body.darkmode .hamburguer span{
     background-color: #d3c2b2;
@@ -66,12 +62,6 @@ body.darkmode section p{
 
 body.darkmode .hero2{
   background-color: var(--dark-beige);
-  /*background-image:
-        radial-gradient(ellipse at 20% 30%, rgba(255,255,255,0.35), transparent 35%),
-        radial-gradient(ellipse at 80% 70%, rgba(81,64,47,0.15), transparent 40%),
-        linear-gradient(135deg, transparent 40%, rgba(81,64,47,0.10) 50%, transparent 60%),
-        linear-gradient(45deg, transparent 45%, rgba(255,255,255,0.3) 50%, transparent 55%);
-*/
   box-shadow: 4px 5px 12px rgba(48, 37, 29, 0.15);
 }
 
@@ -82,10 +72,6 @@ body.darkmode h3{
 body.darkmode h4{
   color: var(--dark-primary);
 }
-/*.año{
-  color: grey;
-  font-weight: var(--font-weight-bold);
-}*/
 
 body.darkmode .educationCard {
   background-color: var(--dark-background);
@@ -102,11 +88,6 @@ body.darkmode .valores {
 body.darkmode .valores h3 {
     color: var(--dark-hero);
 }
-
-
-/*.valores:hover {
-    box-shadow: 0 5px 12px rgba(48, 37, 29, 0.12);
-}*/
 
 /*contacto*/
 
@@ -214,8 +195,23 @@ body.darkmode .skill-tag{
 }
 
 /*DARKMODE DE CHEATSHEETS*/
+/* SUBMENÚ CHEATSHEETS */
+
 body.darkmode #html-header {
-  background-color: var(--color-accent);
+    background-color: var(--color-accent);
+    color: var(--color-background);
+    box-sizing: border-box;
+}
+/*body.darkmode .cheatsheet-nav {
+    background-color: var(--color-accent);
+}
+
+body.darkmode .cheatsheet-nav a {
+    color: var(--dark-text);
+}*/
+
+body.darkmode .cheatsheet-nav a:hover {
+    color: var(--dark-primary);
 }
 
 body.darkmode .cheat-card{

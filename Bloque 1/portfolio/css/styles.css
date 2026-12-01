@@ -47,9 +47,9 @@ body{
   right: 0;
   }
 
-.header-container {
+#header-container {
   background-color: var(--color-background);
-  box-shadow: 0 2px 8px var(--box-shadow);
+  box-shadow: var(--box-shadow);
   height: var(--header-height);
   position: sticky;
   top: 0;
@@ -66,6 +66,7 @@ body{
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
+  position: relative;
   
 }
 
@@ -147,12 +148,12 @@ footer ul{
     height: 3px;
     background-color: #51402F;
   }
-  .menu-burguer {
+  .nav ul.menu-burguer {
     display: none;
     position: absolute;
     top: 100%;
     box-sizing: border-box;
-    right: -100%;
+    right: 100%;
     width: 100%;
     background-color: var(--color-background);
     box-shadow: var(--box-shadow);
@@ -160,10 +161,12 @@ footer ul{
   }
 }
 
+/*cómo mostrar el menú cuando lo abrimos*/
 @media screen and (min-width: 591px) and (max-width:768px) {
   .menu-burguer.abierto {
     display: flex;
     flex-direction: row;
+    box-sizing: border-box;
     right: 0;
   }
 }
@@ -180,9 +183,6 @@ footer ul{
 @media screen and (min-width: 769px) {
   .hamburguer{
     display: none;
-  }
-  ul{
-    display: flex;
   }
 }
 

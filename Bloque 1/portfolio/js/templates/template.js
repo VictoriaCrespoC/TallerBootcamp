@@ -62,7 +62,7 @@ export const footer = `
       <p class="text-footer">&copy; 2026 Victoria Crespo Cruz - Embryologist & Full Stack Developer</p>
     </footer>`;
 
-    export const html = `
+export const html = `
     <div class="cheatsheet-nav">
       <ul>
         <li><a href="#estructure">Estructura</a></li>
@@ -78,7 +78,7 @@ export const footer = `
       </ul>
     </div>`;
 
-    export const css =`
+export const css =`
     <nav class="cheatsheet-nav" aria-label="cheatsheet-nav">
       <ul>
         <li><a href="#reset">reset</a></li>
