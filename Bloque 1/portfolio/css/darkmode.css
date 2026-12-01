@@ -197,18 +197,18 @@ body.darkmode .skill-tag{
 /*DARKMODE DE CHEATSHEETS*/
 /* SUBMENÚ CHEATSHEETS */
 
-body.darkmode #html-header {
+body.darkmode #html-header, #css-header, #js-header {
     background-color: var(--color-accent);
-    color: var(--color-background);
+    color: var(--dark-background);
     box-sizing: border-box;
 }
-/*body.darkmode .cheatsheet-nav {
+body.darkmode .cheatsheet {
     background-color: var(--color-accent);
 }
 
 body.darkmode .cheatsheet-nav a {
     color: var(--dark-text);
-}*/
+}
 
 body.darkmode .cheatsheet-nav a:hover {
     color: var(--dark-primary);

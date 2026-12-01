@@ -163,7 +163,7 @@ footer ul{
 
 /*cómo mostrar el menú cuando lo abrimos*/
 @media screen and (min-width: 591px) and (max-width:768px) {
-  .menu-burguer.abierto {
+  .nav ul.menu-burguer.abierto {
     display: flex;
     flex-direction: row;
     box-sizing: border-box;
@@ -172,8 +172,9 @@ footer ul{
 }
 
 @media screen and (max-width:590px) {
-    .menu-burguer.abierto {
+    .nav ul.menu-burguer.abierto {
     display: flex;
+    box-sizing: border-box;
     right: 0;
     flex-direction: column;
     gap: 15px;

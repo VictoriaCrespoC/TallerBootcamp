@@ -63,7 +63,7 @@ export const footer = `
     </footer>`;
 
 export const html = `
-    <div class="cheatsheet-nav">
+    <nav class="cheatsheet-nav">
       <ul>
         <li><a href="#estructure">Estructura</a></li>
         <li><a href="#openGraph">openGraph</a></li>
@@ -76,7 +76,7 @@ export const html = `
         <li><a href="#multimedia">Multimedia</a></li>
         <li><a href="#htmlConclusion">Buenas prácticas</a></li>
       </ul>
-    </div>`;
+    </nav>`;
 
 export const css =`
     <nav class="cheatsheet-nav" aria-label="cheatsheet-nav">

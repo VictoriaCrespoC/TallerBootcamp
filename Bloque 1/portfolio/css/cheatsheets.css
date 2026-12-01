@@ -212,7 +212,7 @@ strong {
 }
 
 
-#html-header {
+#html-header, #css-header, #js-header {
     background-color: var(--color-background);
     height: var(--header-height);
     position: sticky;
@@ -223,47 +223,33 @@ strong {
 
     margin: 0;
 }
-#css-header {
-    background-color: var(--color-background);
-    height: var(--header-height);
-    position: sticky;
-    top: 0;
-    width: 100%;
-    z-index: 999;
-    box-shadow: var(--box-shadow);
 
-    margin: 0;
-}
-#js-header {
-    background-color: var(--color-background);
-    height: var(--header-height);
-    position: sticky;
-    top: 0;
-    width: 100%;
-    z-index: 999;
-    box-shadow: var(--box-shadow);
-
-    margin: 0;
-}
 
 .cheatsheet-nav {
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    line-height: 0.5;
-    margin: 10px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    
     font-size: 0.5rem;
     box-sizing: border-box;
-    
-    }
+}
+
 
 .cheatsheet-nav ul{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 4px;
     margin: 0;
+    padding: 0;
+    line-height: 1;
+    width: 100%;
+    list-style: none;
+    box-sizing: border-box;
     font-size: var(--font-size-base);
     font-weight: var(--font-weight-bold);
     color: var(--color-primary);
