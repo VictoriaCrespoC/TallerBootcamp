@@ -1,4 +1,4 @@
-export function weatherActual () {
+/*export function weatherActual () {
     const weatherLocation = document.getElementById("weather-location");
 
     if ("geolocation" in navigator) {
@@ -27,7 +27,7 @@ export function weatherActual () {
         weatherLocation.innerHTML = `
         <p>Tu navegador no admite geolocaclización.</p>`;
     }
-};
+};*/
 
 
 
