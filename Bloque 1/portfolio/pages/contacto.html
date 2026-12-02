@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="../css/skills.css">
     <link rel="stylesheet" href="../css/cheatsheets.css">
     <link rel="stylesheet" href="../css/resources.css">
+    <link rel="stylesheet" href="../css/weather.css">
     <link rel="stylesheet" href="../css/darkmode.css">
     
   </head>
@@ -21,7 +22,10 @@
       <section class="formulario">
         <h2>Contacto</h2>
         <p>¿Te gustaría contactar conmigo o compartir alguna idea? Escribe tu mensaje</p>
-        <form id="contacto-form">
+        <form id="contacto-form" action="https://formsubmit.co/vcrespoc31@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portfolio">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_template" value="table">
         <fieldset>
           <legend>Tus datos</legend>
           <div>
@@ -34,7 +38,7 @@
           </div>
           <div>
             <label for="asunto">Asunto</label>
-            <input type="text" id="asunto" name="asunto"  required>
+            <input type="text" id="asunto" name="asunto" required>
           </div>
           <div>
             <label class="mensaje" for="mensaje">Mensaje</label>

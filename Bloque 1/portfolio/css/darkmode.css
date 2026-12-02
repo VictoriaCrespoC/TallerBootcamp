@@ -276,3 +276,29 @@ body.darkmode .resource-card h3 {
 body.darkmode .resource-card p{
     color: var(--dark-primary);
 }
+
+
+/*Darkmode del weather widget*/
+body.darkmode .weather-container {
+    background-color: color-mix(in srgb, var(--dark-accent), 70%black);
+    border: 2px solid var(--color-accent);
+    box-shadow: var(--box-shadow);
+}
+body.darkmode .weather-section h2 {
+    color: var(--darkcent);
+}
+
+body.darkmode .weather-card {
+    background-color: var(--dark-background);
+    border: 1px solid var(--dark-hero);
+}
+
+body.darkmode #weather-form #city-input {
+   background-color: color-mix(in srgb, var(--dark-accent), 70%black);
+}
+
+body.darkmode #weather-form button {
+    color: var(--dark-background);
+    background-color: var(--dark-accent);
+    border: 2px solid var(--dark-accent);
+}
