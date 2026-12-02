@@ -47,8 +47,31 @@
         <div id="cheatsheets-container"></div>
 
       </section>
-      <section class="section" id="recursos">
-        <h2>Recursos</h2>
+      <section class="section" id="proyectos">
+        <h2>Proyectos</h2>
+      </section>
+
+      <section id="weather" class="weather-section">
+        <h2>Weather Widget</h2>
+        <div class="weather-container">
+          <!-- Tiempo según la ubicación del visitante -->
+          <div class="weather-card">
+            <h3>Tiempo en tu ciudad</h3>
+            <div id="weather-location">
+              <p>Esperando ubicación...</p>
+            </div>
+          </div> 
+          <!-- Búsqueda manual de ciudades -->
+          <div class="weather-card">
+            <h3>Consultar otra ciudad</h3>
+            <form id="weather-form">
+              <input type="text" id="city-input" placeholder="Introduce una ciudad" required>
+              <button type="submit">Buscar</button>
+            </form>
+            <div id="weather-search-result"></div>
+          </div>
+        </div>
+
       </section>
 
     </main>
