@@ -37,9 +37,6 @@ import resourcesGenerator from "./utils/resourcesGenerator.js";
 resourcesGenerator();
 
 
-//formulario + asincronia
-import contacto from "./utils/contacto.js";
-contacto();
 
 //weather buttons
 //import {weatherActual, weatherManual} from "./utils/weather.js";
