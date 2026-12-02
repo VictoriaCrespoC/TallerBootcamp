@@ -295,6 +295,7 @@ body.darkmode .weather-card {
 
 body.darkmode #weather-form #city-input {
    background-color: color-mix(in srgb, var(--dark-accent), 70%black);
+   color: var(--dark-text);
 }
 
 body.darkmode #weather-form button {

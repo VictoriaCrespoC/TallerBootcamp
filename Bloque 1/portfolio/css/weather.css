@@ -46,17 +46,48 @@
 .weather-container {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 10px; 
 }
 
+
 .weather-card {
+    align-items: center;
     background-color: var(--color-background);
     padding:  20px;
     margin: 10px;
     gap: 10px;
     border: 1px solid var(--color-hero);
     border-radius: 5%;
+}
+
+#weather-location {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px;
+    font-weight: 800;
+
+}
+
+#weather-icon {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+#weather-temperature {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+#weather-city {
+    font-size: 1rem;
+    margin: 0;
 }
 
 #weather-form {
