@@ -70,16 +70,26 @@
     gap: 8px;
     padding: 20px;
     font-weight: 800;
-
+}
+#weather-search-result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 #weather-icon {
     width: 64px;
     height: 64px;
     object-fit: contain;
+    font-size: 2rem;
 }
 
-#weather-temperature {
+.emoti-tiempo {
+    margin-left: 25px;
+}
+
+#weather-temp {
     font-size: 1.8rem;
     font-weight: bold;
     margin: 0;

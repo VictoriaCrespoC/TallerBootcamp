@@ -38,7 +38,7 @@ resourcesGenerator();
 
 
 
-//weather buttons
+//weather 
 import {weatherActual, weatherManual} from "./utils/weather.js";
 weatherActual();
 weatherManual();
