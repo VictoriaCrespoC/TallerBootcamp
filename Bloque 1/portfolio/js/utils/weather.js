@@ -118,7 +118,7 @@ export async function weatherForecast (city, latitude, longitude) {
     try {    
         const response = await fetch(link);
         if(!response.ok){
-            throw new Error("No se han podido obtener los datos metereológicos. Error;", error);
+            throw new Error("No se han podido obtener los datos metereológicos. Error:", error);
         };
 
         const data = await response.json();

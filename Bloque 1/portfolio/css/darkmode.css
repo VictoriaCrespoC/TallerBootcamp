@@ -103,6 +103,11 @@ body.darkmode .formulario p{
   color: var(--dark-text);
 }
 
+body.darkmode .contactoDark {
+  color: var(--dark-primary);
+  background-color: var(--dark-background);
+}
+
 body.darkmode legend{
   color: var(--dark-secondary);
 }

@@ -525,3 +525,12 @@ input.Enviar{
   border-color: var(--color-accent);
   color: var(--color-accent)
 }
+
+/*pagína thanks*/
+.thanksCard {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}

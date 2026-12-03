@@ -26,23 +26,24 @@
           <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portfolio">
           <input type="hidden" name="_captcha" value="true">
           <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://usuario.github.io/portfolio/pages/thanks.html">
         <fieldset>
           <legend>Tus datos</legend>
           <div>
             <label for="name">Nombre</label>
-            <input type="text" id="name" name="nombre" required>
+            <input type="text" class="contactoDark" id="name" name="nombre" required>
           </div>
           <div>
             <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
+            <input type="email" class="contactoDark" id="email" name="email" required>
           </div>
           <div>
             <label for="asunto">Asunto</label>
-            <input type="text" id="asunto" name="asunto" required>
+            <input type="text" class="contactoDark" id="asunto" name="asunto" required>
           </div>
           <div>
             <label class="mensaje" for="mensaje">Mensaje</label>
-            <textarea name="mensaje" id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+            <textarea name="mensaje" class="contactoDark" id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
           </div>
 
           <input class="Enviar" type="submit" value="Enviar">
