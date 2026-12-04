@@ -2,7 +2,7 @@
 async function getWeather(location) {
     const API_KEY = "8f96419aee4a4c86abd102458262611";
 
-    const url = `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${location}&lang=es`;
+    const url = `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${location}&days=1&lang=es`;
 
     try {
         const response = await fetch(url);
@@ -12,22 +12,60 @@ async function getWeather(location) {
         }
 
         const data = await response.json();
-        const city = data.location.name;
-        const temperature = data.current.temp_c;
-        const icon = data.current.condition.icon;
 
-        document.getElementById("weather-city").textContent = city;
-        document.getElementById("weather-temp").textContent = `${temperature} °C`;
-        const weatherIcon = document.getElementById("weather-icon");
-        weatherIcon.src = `https:${icon}`;
-        weatherIcon.alt = data.current.condition.text;
-        weatherIcon.hidden = false;
-
-        console.log(data);
+        currentWeather(data);
+        hourlyForecast(data);
 
     } catch (error) {
         console.error("Error al consultar el tiempo:", error);
     }
+};
+
+// Mostrar el tiempo actual
+function currentWeather(data) {
+    const city = data.location.name;
+    const country = data.location.country;
+    const temperature = data.current.temp_c;
+    const condition = data.current.condition.text;
+    const icon = data.current.condition.icon;
+    const humidity = data.current.humidity;
+    const precipitation = data.current.precip_mm;
+    const wind = data.current.wind_kph;
+
+    const weatherLocation = document.getElementById("weather-location");
+
+    weatherLocation.innerHTML = `
+        <article class="tarjeta-weather">
+        <div class="general">
+        <h3>${city}, ${country}</h3>
+        <div class="weather-current">
+            <p class="weather-temp">${temperature} °C</p>
+            <img src="https:${icon}" alt="${condition}">
+            <p>${condition}</p>
+        </div>
+        </div>
+
+        <div class="weather-details general">
+            <p>Precipitaciones: ${precipitation} mm</p>
+            <p>Humedad: ${humidity}%</p>
+            <p>Viento: ${wind} km/h</p>
+        </div>
+        </article>
+    `;
+};
+
+// Mostrar la previsión por horas
+function hourlyForecast(data) {
+    const hourly = data.forecast.forecastday[0].hour;
+    const weatherHourly = document.getElementById("weather-hourly");
+
+    weatherHourly.innerHTML = hourly.map((hour) => `
+        <div class="weather-hour">
+            <p>${hour.time.split(" ")[1]}</p>
+            <img src="https:${hour.condition.icon}" alt="${hour.condition.text}">
+            <p>${hour.temp_c} °C</p>
+        </div>
+    `).join("");
 };
 
 //Solicitar permiso de ubicación y mostrar errores
@@ -55,15 +93,6 @@ export function weatherActual () {
     );
 
 };   
-
- 
-
-
-
-
-
-
-
 
 //boton para buscar tiempo en otra ubicación. Hacer el weather widget funcional para cualquiera que visita la página sin mostrar mi API key
 //OpenMeteo API

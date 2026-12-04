@@ -32,10 +32,18 @@
 }
 
 .weather-container {
-    background-color: color-mix(in srgb, var(--color-accent), 70%white);
+    background-image: url("https://res.cloudinary.com/ues3uf7h/image/upload/v1796420022/neda-astani-KWTkd7mHqKE-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     padding: 10px;
     border: 2px solid var(--color-accent);
     box-shadow: var(--box-shadow);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px; 
 }
 .weather-section h2 {
     font-size: var(--font-size-subtitle);
@@ -43,18 +51,11 @@
     color: var(--color-accent);
 }
 
-.weather-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px; 
-}
 
 
 .weather-card {
     align-items: center;
-    background-color: var(--color-background);
+    background-color: color-mix(in srgb, var(--color-background) 60%, transparent);
     padding:  20px;
     margin: 10px;
     gap: 10px;
@@ -62,15 +63,75 @@
     border-radius: 5%;
 }
 
+/*Tarjeta tiempo apikey*/
+.weather-card#tuCiudad {
+    height: auto;
+    width: 400px;
+}
+.weatherManual {
+    gap: 10px;
+}
 #weather-location {
+    background-color: color-mix(in srgb, var(--color-border) 60%, transparent);
+    padding: 15px;
+    font-weight: var(--font-size-base);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 10px;
+}
+#weather-location .tarjeta-weather {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+#weather-location .tarjeta-weather h3{
+    color: var(--color-background);
+    font-size: small;
+}
+#weather-location .general {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    text-align: center;
     justify-content: center;
-    gap: 8px;
-    padding: 20px;
-    font-weight: 800;
 }
+#weather-hourly {
+    box-sizing: border-box;
+    max-width: 100%;
+    min-width: 0;
+    background-color: var(--color-beige);
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding: 10px 5px;
+}
+.weather-hour {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0; 
+}
+
+#weather-hourly::-webkit-scrollbar {
+    height: 8px;
+}
+
+/*estilo al scrollbar:*/
+#weather-hourly::-webkit-scrollbar-thumb {
+    background-color: var(--color-primary);
+    border-radius: 10px;
+}
+#weather-hourly::-webkit-scrollbar-track {
+    background-color: var(--color-accent);
+    border-radius: 10px;
+}
+
+/*tarjeta tiempo otra ciudad: */
 #weather-search-result{
     display: flex;
     flex-direction: column;
