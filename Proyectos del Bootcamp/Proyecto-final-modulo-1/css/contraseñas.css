@@ -79,3 +79,23 @@
     font-weight: var(--font-weight-bold);
 }
 
+.respuestaPassword {
+    background-color: var(--color-background);
+    border-radius: 10%;
+    padding: 10px;
+}
+.keyMessage {
+    color: var(--color-secondary);
+    font-weight: var(--font-weight-bold);
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+}
+.keyAnswer {
+    background-color: var(--color-tertiary);
+    border-radius: 5%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+}

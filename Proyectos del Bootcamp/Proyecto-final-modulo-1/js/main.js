@@ -16,3 +16,8 @@ weatherActual();
 //Links
 import {linkElements} from "./utils/links.js";
 linkElements();
+
+//Password Generator
+import {generatePassword} from "./utils/keyGenerator.js";
+
+

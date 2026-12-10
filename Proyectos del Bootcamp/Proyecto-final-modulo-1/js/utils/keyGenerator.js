@@ -1,0 +1,36 @@
+import { caracteres } from "../data/passwordCharacters.js";
+
+const length = document.getElementById("length");
+const keyBtn = document.getElementById("keyGenerator");
+const mensaje = document.querySelector(".keyMessage");
+const respuesta = document.querySelector(".keyAnswer");
+
+keyBtn.addEventListener ("click", (event) =>{
+    event.preventDefault();
+
+    const longitud = Number(length.value);  //Number evita que la respuesta sea un string y me devuelve el valor numérico
+    const password = generatePassword(longitud);
+
+    mensaje.textContent = "Contraseña generada:";
+    respuesta.textContent = password;
+    
+});
+
+export function generatePassword(longitud) {
+
+    let password = "";
+
+    const todosCaracteres = caracteres.map(categoria => Object.values(categoria)[0]).join("");
+    //categoría representa cada objeto (numbers, upper...) el indice [0] es para acceder a los elementos que tiene que en este caso es uno solo, por eso el 0
+    //Recorremos el array, extraemos el valor de cada objeto y unimos todas las cadenas en una sola para disponer de todos los caracteres posibles.
+
+    for (let i = 0; i < longitud; i++) {
+
+        const selector = Math.floor(Math.random() * todosCaracteres.length);
+        const response = todosCaracteres[selector];
+
+        password += response;
+
+    }
+    return password;
+}

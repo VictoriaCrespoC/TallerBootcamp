@@ -28,10 +28,13 @@
                     <label for="length">Indica el número de caracteres que deseas que tenga tu contraseña</label>
                     <div class="numBtn">
                         <input type="number" id="length" name="length" min="12" max="50" value="12" required>
-                        <button type="button" class="keyGenerator">Generar contraseña</button>
+                        <button type="button" class="keyGenerator" id="keyGenerator">Generar contraseña</button>
                     </div>
                 </div>
-                <p class="keyAnswer"></p>
+                <div class="respuestaPassword">
+                    <p class="keyMessage"></p>
+                    <p class="keyAnswer"></p>
+                </div>
             </section>
             <section id="weather" class="weather-section">
                 <h2>Weather Widget</h2>
