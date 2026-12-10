@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UFT-8"/>
+        <title>Proyecto modulo 1_Victoria</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <meta name="description" content="En este proyecto se ponen en práctica e integran los conocimientos y habilidades adquiridos durante el módulo 1 del Bootcamp de desarrollo web + IA, aplicando los fundamentos del desarrollo web para construir una página web funcional."/>
+
+        <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+        
+        <link rel="stylesheet" href="../css/reset.css">
+        <link rel="stylesheet" href="../css/styles.css">
+        <link rel="stylesheet" href="../css/contraseñas.css">
+        <link rel="stylesheet" href="../css/links.css">
+        <link rel="stylesheet" href="../css/reloj.css">
+        <link rel="stylesheet" href="../css/weather.css">
+    </head>
+
+    <body>
+        <div id="header-container"></div>
+        <main>
+            <section class="keyGenerator">
+                <h2>Generador de contraseñas seguras</h2>
+                <div class="keyOptions">
+                    <label for="length" name="length">Indica el número de caracteres que deseas que tenga tu contraseña</label>
+                    <div class="numBtn">
+                        <input type="number" id="length" name="length" min="12" max="50" value="12" required>
+                        <button class="keyGenerator">Generar contraseña</button>
+                    </div>
+                </div>
+                <p class="keyAnswer"></p>
+            </section>
+        </main>
+        <div id="footer-container"></div>
+        <script type="module" src="../js/main.js"></script>
+    </body>
+</html>

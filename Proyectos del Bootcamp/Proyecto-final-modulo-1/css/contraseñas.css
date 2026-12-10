@@ -1,0 +1,81 @@
+:root {
+    --color-primary: #5A360C;
+    --color-secondary: #8B5E3C;
+    --color-tertiary: #C8A985;
+
+    --color-background: #E7D6C2;
+
+    --color-accent-dark: #B76E4C;
+
+    --color-text: #3E2A1B;
+    --color-text-light: #6B4F3B;
+
+    --color-border: #DEC8B3;
+  
+    --font-family: Roboto, sans-serif;
+
+    --font-size-title: 2rem;
+    --font-size-subtitle: 1.5rem;
+    --font-size-base: 1rem;
+    --font-size-button: 14px;
+
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-black: 900;
+
+    --box-shadow: 0 2px 5px rgba(93, 90, 86, 0.718);
+}
+
+.keyGenerator {
+    background-color: color-mix(in srgb, var(--color-background) 60%, transparent);
+    padding: 20px;    
+    margin: 20px;
+    height: auto;
+    width: 400px;
+}
+
+.keyGenerator h2 {
+    font-size: var(--font-size-subtitle);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+    display: flex;
+    justify-content: center;
+}
+
+.keyOptions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-sizing: content-box;
+}
+
+.numBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.numBtn input {
+    background-color: var(--color-tertiary);
+    width: 70px;
+    min-width: 0;
+    border: 2px solid var(--color-accent-dark);
+    display: flex;
+    justify-content: center;
+}
+
+.numBtn button {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--color-accent-dark);
+    color: var(--color-background);
+    font-size: var(--font-size-button);
+    font-weight: var(--font-weight-bold);
+}
+

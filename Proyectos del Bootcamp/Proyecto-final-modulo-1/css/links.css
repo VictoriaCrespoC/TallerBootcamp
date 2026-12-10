@@ -1,0 +1,110 @@
+:root {
+    --color-primary: #5A360C;
+    --color-secondary: #8B5E3C;
+    --color-tertiary: #C8A985;
+
+    --color-background: #E7D6C2;
+
+    --color-accent-dark: #B76E4C;
+
+    --color-text: #3E2A1B;
+    --color-text-light: #6B4F3B;
+
+    --color-border: #DEC8B3;
+  
+    --font-family: Roboto, sans-serif;
+
+    --font-size-title: 2rem;
+    --font-size-subtitle: 1.5rem;
+    --font-size-base: 1rem;
+    --font-size-button: 14px;
+
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-black: 900;
+
+    --border-width: 1px;
+    --border-style: solid;
+
+    --header-height: 60px;
+    --spacing-main: 50px;
+    --box-shadow: 0 2px 5px rgba(93, 90, 86, 0.718);
+}
+
+.linkList{
+    background-color: color-mix(in srgb, var(--color-background) 60%, transparent);
+    padding: 20px;    
+    margin: 20px;
+    height: auto;
+    width: 400px;
+}
+.listado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkList h2 {
+    font-size: var(--font-size-subtitle);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary);
+}
+
+.elements {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 10px;
+}
+
+.linkList input {
+    background-color: var(--color-tertiary);
+    color: var(--color-text);
+    border: 2px solid var(--color-secondary);
+}
+
+.linkList .añadirLink {
+    background-color: var(--color-accent-dark);
+    color: var(--color-background);
+    font-weight: var(--font-weight-bold);
+    
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    width: 100%;
+}
+
+.lista {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.lista li {
+    position: relative;
+    padding-top: 15px;
+}
+.deleteBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-accent-dark);
+    position: absolute;
+    top: -2px;
+    right: -6px;
+    border: 2px solid var(--color-accent-dark);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+.lista a {
+      background-color: color-mix(in srgb, var(--color-primary) 40%, transparent);
+      padding: 7px; 
+      border: 2px color-mix(in srgb, var(--color-primary) 40%, transparent);
+      border-radius: 5%;
+}
