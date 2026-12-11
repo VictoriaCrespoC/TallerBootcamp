@@ -21,48 +21,54 @@
         <main>
             <h1>Tu día, tus herramientas, tu espacio.</h1>
             <p class="eslogan">Un espacio personal con todo lo que necesitas para consultar, organizar y simplificar tu día. </p>
-            <section class="clock">
-                <div id="reloj">
-                    <p id="hora">00:00:00</p>
-                    <p id="fecha">00/00/0000</p>
+            <div class="dashboard">
+                <div class="columna-izquierda">
+                    <section class="keyGenerator">
+                        <h2>Generador de contraseñas seguras</h2>
+                        <div class="keyOptions">
+                            <label for="length">Indica el número de caracteres que deseas que tenga tu contraseña</label>
+                            <div class="numBtn">
+                                <input type="number" id="length" name="length" min="12" max="50" value="12" required>
+                                <button type="button" class="keyGenerator" id="keyGenerator">Generar contraseña</button>
+                            </div>
+                        </div>
+                        <div class="respuestaPassword">
+                            <p class="keyMessage"></p>
+                            <p class="keyAnswer"></p>
+                        </div>
+                    </section>
+                    <section class="linkList">
+                        <h2>Enlaces de interés</h2>
+                        <form>
+                            <div class="elements">
+                               <input type="text" id="nombre" placeholder="Nombre de tu enlace" required>
+                               <input type="url" id="url" placeholder="Pega aquí la URL" required>
+                               <button class="añadirLink" type="submit">Añadir link</button>
+                            </div>
+                            <ul class="lista"></ul>
+                        </form>
+                    </section>
                 </div>
-            </section>
-            <section class="keyGenerator">
-                <h2>Generador de contraseñas seguras</h2>
-                <div class="keyOptions">
-                    <label for="length">Indica el número de caracteres que deseas que tenga tu contraseña</label>
-                    <div class="numBtn">
-                        <input type="number" id="length" name="length" min="12" max="50" value="12" required>
-                        <button type="button" class="keyGenerator" id="keyGenerator">Generar contraseña</button>
-                    </div>
+                <div class="columna-derecha">
+                    <section class="clock">
+                        <div id="reloj">
+                            <p id="hora">00:00:00</p>
+                            <p id="fecha">00/00/0000</p>
+                        </div>
+                    </section>
+                    <section id="weather" class="weather-section">
+                        <h2>Weather Widget</h2>
+                        <div class="weather-card">
+                           <div id="weather-location">
+                               <p id="weather-temp" class="weather-temp"></p>
+                               <img id="weather-icon" src="" alt="" hidden>
+                               <p id="weather-city">Esperando ubicación..</p>
+                            </div>
+                            <div id="weather-hourly"></div>
+                        </div> 
+                    </section>
                 </div>
-                <div class="respuestaPassword">
-                    <p class="keyMessage"></p>
-                    <p class="keyAnswer"></p>
-                </div>
-            </section>
-            <section id="weather" class="weather-section">
-                <h2>Weather Widget</h2>
-                <div class="weather-card">
-                    <div id="weather-location">
-                        <p id="weather-temp" class="weather-temp"></p>
-                        <img id="weather-icon" src="" alt="" hidden>
-                        <p id="weather-city">Esperando ubicación..</p>
-                    </div>
-                    <div id="weather-hourly"></div>
-                </div> 
-            </section>
-            <section class="linkList">
-                <h2>Enlaces de interés</h2>
-                <form>
-                    <div class="elements">
-                        <input type="text" id="nombre" placeholder="Nombre de tu enlace" required>
-                        <input type="url" id="url" placeholder="Pega aquí la URL" required>
-                        <button class="añadirLink" type="submit">Añadir link</button>
-                    </div>
-                    <ul class="lista"></ul>
-                </form>
-            </section>
+            </div>
         </main>
         <div id="footer-container"></div>
         <script type="module" src="./js/main.js"></script>
