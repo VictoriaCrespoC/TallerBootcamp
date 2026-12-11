@@ -27,6 +27,8 @@
     --font-weight-bold: 700;
     --font-weight-black: 900;
 
+    --text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+
     --border-width: 1px;
     --border-style: solid;
 
@@ -48,6 +50,7 @@ body {
     top: 0;
     left: 0;
     right: 0;
+    text-align: center;
 
     background-size: cover;
     background-position: center;
@@ -87,21 +90,23 @@ h1 {
   font-size: var(--font-size-title);
   font-weight: var(--font-weight-regular);
   color: var(--color-background);
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  text-shadow: var(--text-shadow);
   padding: 20px;
   padding-bottom: 0;
   display: flex;
   justify-content: center;
+  text-align: center;
 }
 .eslogan {
   font-size: var(--font-size-base);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-bold);
   color: var(--color-primary);
   text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.77);
   padding: 20px;
   padding-top: 10px;
   display: flex;
   justify-content: center;
+  text-align: center;
 }
 
 

@@ -19,5 +19,11 @@ linkElements();
 
 //Password Generator
 import {generatePassword} from "./utils/keyGenerator.js";
+generatePassword();
+
+//Reloj:
+import {actualizarReloj} from "./utils/clock.js";
+actualizarReloj();
+
 
 
