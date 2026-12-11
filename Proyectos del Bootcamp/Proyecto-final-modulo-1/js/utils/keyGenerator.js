@@ -2,14 +2,32 @@ import { caracteres } from "../data/passwordCharacters.js";
 
 const length = document.getElementById("length");
 const keyBtn = document.getElementById("keyGenerator");
-const mensaje = document.querySelector(".keyMessage");
-const respuesta = document.querySelector(".keyAnswer");
+const sectionKey= document.querySelector(".password");
 
 keyBtn.addEventListener ("click", (event) =>{
     event.preventDefault();
 
     const longitud = Number(length.value);  //Number evita que la respuesta sea un string y me devuelve el valor numérico
     const password = generatePassword(longitud);
+
+    const contenedor = document.createElement("div");
+    contenedor.classList.add("respuestaPassword");
+    const mensaje = document.createElement("p");
+    mensaje.classList.add("keyMessage");
+    const respuesta = document.createElement("p");
+    respuesta.classList.add("keyAnswer");
+
+    //borrar respuesta anterior para nueva contraseña:
+    const anterior = document.querySelector(".respuestaPassword");
+    if(anterior) {
+        anterior.remove();
+    }
+
+    //Introducir la nueva contraseña
+    sectionKey.appendChild(contenedor);
+    
+    contenedor.appendChild(mensaje);
+    contenedor.appendChild(respuesta);
 
     mensaje.textContent = "Contraseña generada:";
     respuesta.textContent = password;
