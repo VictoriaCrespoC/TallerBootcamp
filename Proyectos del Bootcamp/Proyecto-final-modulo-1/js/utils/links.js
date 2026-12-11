@@ -6,6 +6,10 @@ export function linkElements(){
     const lista = document.querySelector(".lista");
     const button = document.querySelector(".añadirLink");
     
+    if (!nombre || !url || !lista || !button) {
+       return;
+    }
+
     loadLinks();
 
     button.addEventListener("click", (event) => {

@@ -4,6 +4,8 @@ const length = document.getElementById("length");
 const keyBtn = document.getElementById("keyGenerator");
 const sectionKey= document.querySelector(".password");
 
+if (keyBtn) {
+
 keyBtn.addEventListener ("click", (event) =>{
     event.preventDefault();
 
@@ -33,7 +35,7 @@ keyBtn.addEventListener ("click", (event) =>{
     respuesta.textContent = password;
     
 });
-
+};
 export function generatePassword(longitud) {
 
     let password = "";
