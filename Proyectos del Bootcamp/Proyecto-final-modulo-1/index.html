@@ -23,6 +23,25 @@
             <p class="eslogan">Un espacio personal con todo lo que necesitas para consultar, organizar y simplificar tu día. </p>
             <div class="dashboard">
                 <div class="columna-izquierda">
+                    <section class="clock">
+                        <div id="reloj">
+                            <p id="hora">00:00:00</p>
+                            <p id="fecha">00/00/0000</p>
+                        </div>
+                    </section>
+                    <section id="weather" class="weather-section">
+                        <h2>Weather Widget</h2>
+                        <div class="weather-card">
+                           <div id="weather-location">
+                               <p id="weather-temp" class="weather-temp"></p>
+                               <img id="weather-icon" src="" alt="" hidden>
+                               <p id="weather-city">Esperando ubicación..</p>
+                            </div>
+                            <div id="weather-hourly"></div>
+                        </div> 
+                    </section>
+                </div>
+                <div class="columna-derecha">
                     <section class="password">
                         <h2>Generador de contraseñas seguras</h2>
                         <div class="keyOptions">
@@ -43,25 +62,6 @@
                             </div>
                             <ul class="lista"></ul>
                         </form>
-                    </section>
-                </div>
-                <div class="columna-derecha">
-                    <section class="clock">
-                        <div id="reloj">
-                            <p id="hora">00:00:00</p>
-                            <p id="fecha">00/00/0000</p>
-                        </div>
-                    </section>
-                    <section id="weather" class="weather-section">
-                        <h2>Weather Widget</h2>
-                        <div class="weather-card">
-                           <div id="weather-location">
-                               <p id="weather-temp" class="weather-temp"></p>
-                               <img id="weather-icon" src="" alt="" hidden>
-                               <p id="weather-city">Esperando ubicación..</p>
-                            </div>
-                            <div id="weather-hourly"></div>
-                        </div> 
                     </section>
                 </div>
             </div>
