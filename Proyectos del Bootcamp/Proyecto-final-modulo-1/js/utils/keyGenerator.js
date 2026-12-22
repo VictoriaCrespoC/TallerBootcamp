@@ -31,12 +31,23 @@ keyBtn.addEventListener ("click", (event) =>{
     contenedor.appendChild(mensaje);
     contenedor.appendChild(respuesta);
 
-    mensaje.textContent = "Contraseña generada:";
-    respuesta.textContent = password;
+    if (password === null) {
+        mensaje.textContent = "No se ha podido generar la contraseña";
+        respuesta.textContent = "Introduce un número entero entre 12 y 50.";
+    } else {
+        mensaje.textContent = "Contraseña generada:";
+        respuesta.textContent = password;
+    }
     
 });
 };
 export function generatePassword(longitud) {
+    
+    //Primero hay que validar la longitud
+    if(!Number.isInteger(longitud) || longitud < 12 || longitud > 50) {
+        return null;
+    }
+
 
     let password = "";
 
