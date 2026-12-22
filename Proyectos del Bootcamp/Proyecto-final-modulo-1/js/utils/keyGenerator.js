@@ -57,9 +57,7 @@ export function generatePassword(longitud) {
         return grupo[indice];
     });
 
-    const todosCaracteres = password.join("");
-    //categoría representa cada objeto (numbers, upper...) el indice [0] es para acceder a los elementos que tiene que en este caso es uno solo, por eso el 0
-    //Recorremos el array, extraemos el valor de cada objeto y unimos todas las cadenas en una sola para disponer de todos los caracteres posibles.
+    const todosCaracteres = grupos.join("");
 
     //Completar los caracteres que faltam
     while (password.length < longitud) {
