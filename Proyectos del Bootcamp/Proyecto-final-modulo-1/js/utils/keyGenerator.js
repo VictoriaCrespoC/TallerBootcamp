@@ -48,20 +48,32 @@ export function generatePassword(longitud) {
         return null;
     }
 
+    //Obtener los 4 grupos de caracteres
+    const grupos = caracteres.map(categoria => Object.values(categoria)[0]);
 
-    let password = "";
+    //Seleccionar obligatoriamente un carácter de cada grupo
+    let password = grupos.map(grupo => {
+        const indice = Math.floor(Math.random() * grupo.length);
+        return grupo[indice];
+    });
 
-    const todosCaracteres = caracteres.map(categoria => Object.values(categoria)[0]).join("");
+    const todosCaracteres = password.join("");
     //categoría representa cada objeto (numbers, upper...) el indice [0] es para acceder a los elementos que tiene que en este caso es uno solo, por eso el 0
     //Recorremos el array, extraemos el valor de cada objeto y unimos todas las cadenas en una sola para disponer de todos los caracteres posibles.
 
-    for (let i = 0; i < longitud; i++) {
-
-        const selector = Math.floor(Math.random() * todosCaracteres.length);
-        const response = todosCaracteres[selector];
-
-        password += response;
-
+    //Completar los caracteres que faltam
+    while (password.length < longitud) {
+        const indice = Math.floor(Math.random() * todosCaracteres.length);
+        password.push(todosCaracteres[indice]);
     }
-    return password;
+
+    //Mezclar los caracteres con Fisher-Yates
+    for (let i = password.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [password[i], password[j]] = [password[j], password[i]];
+    }
+
+    //Convertir el array en una cadena
+    return password.join("");
 }
