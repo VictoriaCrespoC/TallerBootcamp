@@ -1,3 +1,19 @@
+//Mostrar errores 
+function showWeatherError(message) {
+    const weatherLocation = document.getElementById("weather-location");
+    const weatherHourly = document.getElementById("weather-hourly");
+
+    if (!weatherLocation) return;
+
+    weatherLocation.innerHTML = `
+        <p class="weather-error">${message}</p>
+    `;
+
+    if (weatherHourly) {
+        weatherHourly.innerHTML = "";
+    }
+}
+
 // Consultar Weather API
 async function getWeather(location) {
     const API_KEY = "8f96419aee4a4c86abd102458262611";
@@ -18,6 +34,7 @@ async function getWeather(location) {
 
     } catch (error) {
         console.error("Error al consultar el tiempo:", error);
+        showWeatherError("No ha sido posible cargar la información meteorológica. Inténtalo más tarde.");
     }
 };
 
@@ -91,12 +108,10 @@ export function weatherActual () {
         },
         (error) => {
             const weatherCity = document.getElementById("weather-city");
-
-            if (error.code === error.PERMISSION_DENIED) {
-                weatherCity.textContent = "No has permitido acceder a tu ubicación. Puedes consultar el tiempo introduciendo una ciudad.";
-            } else {
-                weatherCity.textContent = "No se ha podido obtener tu ubicación. Puedes consultar el tiempo introduciendo una ciudad.";
-            }
+            console.warn(error);
+            weatherCity.textContent = "No has permitido acceder a tu ubicación.";
+            getWeather("Madrid");
+           
         }
     );
 
