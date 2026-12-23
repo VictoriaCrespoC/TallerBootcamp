@@ -24,6 +24,8 @@ generatePassword();
 //Reloj:
 import {actualizarReloj} from "./utils/clock.js";
 actualizarReloj();
+setInterval(actualizarReloj, 1000);
+
 
 
 

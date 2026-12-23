@@ -4,15 +4,15 @@ export function linkElements(){
     const nombre = document.getElementById("nombre");
     const url = document.getElementById("url");
     const lista = document.querySelector(".lista");
-    const button = document.querySelector(".añadirLink");
+    const form = document.querySelector(".linkList form");
     
-    if (!nombre || !url || !lista || !button) {
+    if (!nombre || !url || !lista || !form) {
        return;
     }
 
     loadLinks();
 
-    button.addEventListener("click", (event) => {
+    form.addEventListener("submit", (event) => {
         event.preventDefault();
 
         const nuevoLink = {
